@@ -10,5 +10,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "packageManager": "pnpm@10.28.0"
+  "packageManager": "pnpm@10.28.0",
+  "buildOptions": {
+    "name": "jianjianComponents",
+    "formats": [
+      "cjs",
+      "esm",
+      "iife"
+    ]
+  },
+  "dependencies": {
+    "@monorepo-jianjian/packages-utils": "workspace:*"
+  }
 }
