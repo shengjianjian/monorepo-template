@@ -14,11 +14,12 @@
     "precommit": "lint-staged",
     "build:packages": "node scripts/build.js",
     "dev:packages": "node scripts/dev.js",
-    "vitest": "vitest"
+    "vitest": "vitest",
+    "preinstall": "node preinstall.js"
   },
   "config": {
     "commitizen": {
-      "path": "@commitlint/cz-commitlint"
+      "path": "node_modules/cz-git"
     }
   },
   "keywords": [],
@@ -33,7 +34,6 @@
   "devDependencies": {
     "@commitlint/cli": "^20.3.1",
     "@commitlint/config-conventional": "^20.3.1",
-    "@commitlint/cz-commitlint": "^20.3.1",
     "@cspell/dict-lorem-ipsum": "^4.0.5",
     "@eslint/js": "^9.39.2",
     "@rollup/plugin-commonjs": "^29.0.0",
