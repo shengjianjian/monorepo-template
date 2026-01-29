@@ -8,7 +8,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint:prettier": "prettier --write \"**/*.{js,ts,mjs,cjs,json,tsx,css,less,scss,vue,html,md}\"",
     "lint:eslint": "eslint",
-    "lint:spellcheck": "cspell lint \"(packages|apps|docs)/**/*.{is,ts,mjs,cjs,json,css,less,scss,vue,html,md}\"",
+    "lint:spellcheck": "cspell lint \"(packages|apps|docs)/**/*.{js,ts,mjs,cjs,json,css,less,scss,vue,html,md}\"",
     "commit": "git-cz",
     "prepare": "husky",
     "precommit": "lint-staged",
