@@ -105,7 +105,7 @@ importers:
 
   packages/components:
     dependencies:
-      '@monorepo-jianjian/packages-utils':
+      '@monorepo-template/packages-utils':
         specifier: workspace:*
         version: link:../utils
 

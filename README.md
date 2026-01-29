@@ -5,7 +5,7 @@
 ## 📁 项目结构
 
 ```
-monorepo-jianjian/
+monorepo-template/
 ├── apps/                    # 应用程序
 │   ├── frontend/
 │   │   ├── web/            # Web 前端应用 (Vue 3 + Vite)
@@ -77,20 +77,20 @@ pnpm run build:packages
 
 ## 🏗 Packages 说明
 
-### @monorepo-jianjian/packages-utils
+### @monorepo-template/packages-utils
 
 工具函数库，提供通用的 JavaScript/TypeScript 工具函数。
 
 - 构建格式: CJS, ESM
 
-### @monorepo-jianjian/packages-components
+### @monorepo-template/packages-components
 
 Vue 3 组件库，提供可复用的 UI 组件。
 
 - 构建格式: CJS, ESM, IIFE
-- 依赖: @monorepo-jianjian/packages-utils
+- 依赖: @monorepo-template/packages-utils
 
-### @monorepo-jianjian/packages-cli
+### @monorepo-template/packages-cli
 
 CLI 工具包，提供命令行工具支持。
 

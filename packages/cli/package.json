@@ -1,5 +1,5 @@
 {
-  "name": "@monorepo-jianjian/packages-cli",
+  "name": "@monorepo-template/packages-cli",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",

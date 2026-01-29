@@ -1,5 +1,5 @@
 {
-  "name": "@monorepo-jianjian/packages-components",
+  "name": "@monorepo-template/packages-components",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -20,6 +20,6 @@
     ]
   },
   "dependencies": {
-    "@monorepo-jianjian/packages-utils": "workspace:*"
+    "@monorepo-template/packages-utils": "workspace:*"
   }
 }
