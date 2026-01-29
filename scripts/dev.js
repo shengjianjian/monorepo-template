@@ -34,7 +34,7 @@ async function dev() {
 
     watcher.on("event", event => {
       const timestamp = getTimestamp();
-      
+
       if (event.code === "START") {
         console.log(`\n🔄 [${timestamp}] [${name}] 开始监听文件变化...`);
       } else if (event.code === "ERROR") {

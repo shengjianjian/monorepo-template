@@ -1,46 +1,42 @@
 {
-    "import": [
-        "@cspell/dict-lorem-ipsum/cspell-ext.json"
-    ],
-    "caseSensitive": true,
-    "dictionaries": [
-        "custom-dictionary"
-    ],
-    "dictionaryDefinitions": [
-        {
-            "name": "custom-dictionary",
-            "path": "./.cspell/custom-dictionary.txt",
-            "addWords": true
-        }
-    ],
-    "ignorePaths":[
-        "**/node_modules/**",
-        "**/dist/**",
-        "**/build/**",
-        "**/lib/**",
-        "**/docs/**",
-        "**/vendor/**",
-        "**/public/**",
-        "**/static/**",
-        "**/out/**",
-        "**/tmp/**",
-        "**/coverage/**",
-        "**/.git/**",
-        "**/*.d.ts",
-        "**/*.md",
-        "**/*.min.js",
-        "**/*.min.css",
-        "**/package.json",
-        "**/pnpm-lock.yaml",
-        "**/pnpm-workspace.yaml",
-        "**/tsconfig.json",
-        "**/stats.html",
-        "eslint.config.js",
-        "prettier.config.js",
-        ".gitignore",
-        ".prettierignore",
-        "cspell.json",
-        "commitlint.config.js",
-        ".cspell"
-    ]
+  "import": ["@cspell/dict-lorem-ipsum/cspell-ext.json"],
+  "caseSensitive": true,
+  "dictionaries": ["custom-dictionary"],
+  "dictionaryDefinitions": [
+    {
+      "name": "custom-dictionary",
+      "path": "./.cspell/custom-dictionary.txt",
+      "addWords": true
+    }
+  ],
+  "ignorePaths": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/lib/**",
+    "**/docs/**",
+    "**/vendor/**",
+    "**/public/**",
+    "**/static/**",
+    "**/out/**",
+    "**/tmp/**",
+    "**/coverage/**",
+    "**/.git/**",
+    "**/*.d.ts",
+    "**/*.md",
+    "**/*.min.js",
+    "**/*.min.css",
+    "**/package.json",
+    "**/pnpm-lock.yaml",
+    "**/pnpm-workspace.yaml",
+    "**/tsconfig.json",
+    "**/stats.html",
+    "eslint.config.js",
+    "prettier.config.js",
+    ".gitignore",
+    ".prettierignore",
+    "cspell.json",
+    "commitlint.config.js",
+    ".cspell"
+  ]
 }
