@@ -40,6 +40,11 @@ export default defineConfig(
     languageOptions: {
       globals: {
         ...globals.browser
+      },
+      parserOptions: {
+        parser: tseslint.parser,
+        ecmaVersion: "latest",
+        sourceType: "module"
       }
     }
   },
